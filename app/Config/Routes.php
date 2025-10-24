@@ -5,7 +5,8 @@ use CodeIgniter\Router\RouteCollection;
 /**
  * @var RouteCollection $routes
  */
-$routes->get('/', 'Home::index');
+// Redirect root to /absensi
+$routes->get('/', 'AbsensiController::index');
 
 // Absensi Routes
 $routes->group('absensi', function($routes) {
